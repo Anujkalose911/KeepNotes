@@ -19,3 +19,5 @@ export type Note = {
   isPinned?: boolean;   // default false used in case of pinned notes which are basically notes that stay at the top
   position?: number;  // used for ordering notes un case the feature of drag and drop reordering is implemented
 };
+
+//Do approve my first pr 😀
